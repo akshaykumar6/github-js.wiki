@@ -1,6 +1,6 @@
 ## User Profile
 
-It will render GitHub user details to the selector. Only the public repositories count will be shown on the widget.
+It will render GitHub user details to the selector. Only the public repositories count will be shown in the widget.
 
 **Parameters**
 * _username_ is a string which has to be valid GitHub account username.
