@@ -13,7 +13,7 @@ It will render GitHub user details to the selector. Only the public repositories
   });
 ```
 
-## User Profile
+## User Activity
 
 It will render GitHub user details and public activity to the selector. Activities older than 90 days will not be shown in the feed.
 
