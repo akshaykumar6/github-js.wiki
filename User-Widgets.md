@@ -1,5 +1,3 @@
-# User Widgets
-
 ## User Profile
 
 It will render GitHub user details to the selector. Only the public repositories count will be shown on the widget.
