@@ -3,9 +3,9 @@
 Github.js is a JavaScript plugin over [GitHub APIs v3](https://developer.github.com/v3/). It gives an easy way to feature your GitHub open-source contributions on your website or portfolio.
 
 It provides widgets with simple UI featuring profile details and stream of public activities. Three types of useful widgets:
-* User
-* Repository
-* Organization
+* [User](https://github.com/akshaykumar6/github-js/wiki/User-Widgets)
+* [Repository](https://github.com/akshaykumar6/github-js/wiki/Repository-Widgets)
+* [Organization](https://github.com/akshaykumar6/github-js/wiki/Organization-Widgets)
 
 # Demo
 
