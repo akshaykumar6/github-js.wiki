@@ -32,3 +32,19 @@ Github.js is available via [bower](http://bower.io/search/?q=githubjs) and [npm]
 $ bower install --save githubjs
 $ npm install --save githubjs
 ```
+
+# Authorization
+
+GitHub APIs have [rate limit](https://developer.github.com/v3/#rate-limiting) on the number of requests a user can make. An Authenticated user can make upto 5,000 requests per hour. But, unauthenticated user can only make 60 requests per hour. Unauthenticated requests are associated with your IP address. Therefore, authenticated requests are always preferred. All the widgets support [OAuth](https://developer.github.com/v3/oauth/) authorization protocol of GitHub.
+
+You can pass this token with other parameters like:
+
+```javascript
+Github.userProfile({
+  username: "jashkenas",
+  OAuth: 'OAUTH-TOKEN',
+  selector: ".user-1"
+});
+```
+
+You can create your personal access token [here](https://github.com/settings/applications).
