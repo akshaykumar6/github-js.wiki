@@ -1,5 +1,3 @@
-# Getting Started
-
 This documentation is designed to let you quickly start exploring and developing web applications with the Github.js library.
 
 ## Download and Setup
